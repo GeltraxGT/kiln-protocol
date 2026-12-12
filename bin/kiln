@@ -1,0 +1,210 @@
+#!/usr/bin/env python3
+"""Kiln Protocol CLI.
+
+Simulation with invented constants; not measured kiln data.
+
+Usage:
+    bin/kiln demo                     small real run summary
+    bin/kiln bench [--n N] [--seeds S] [--out PATH]
+    bin/kiln sim [--mix MIX] [--strategy STRATEGY] [--n N]
+                 [--seed SEED] [--json]
+
+Exit codes: 0 success, 2 usage error or refusal (kiln.core unavailable;
+numbers are never fabricated), 1 runtime error.
+"""
+
+import argparse
+import json
+import subprocess
+import sys
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parent.parent
+if str(ROOT) not in sys.path:
+    sys.path.insert(0, str(ROOT))
+
+MIXES = ("uniform", "mixed", "wet", "thick")
+STRATEGIES = ("careful", "standard", "rush", "continuous")
+METRIC_KEYS = (
+    "pieces",
+    "loads",
+    "good",
+    "cracked",
+    "mean_quality",
+    "crack_rate",
+    "good_rate",
+    "duration_hours_per_load",
+    "throughput_good_per_day",
+    "energy_proxy",
+    "cost_per_good",
+)
+LABEL = "Simulation with invented constants; not measured kiln data."
+
+USAGE = """usage: kiln <demo|bench|sim> [options]
+
+Kiln Protocol CLI. Simulation with invented constants; not measured
+kiln data.
+
+commands:
+  demo    small real run summary (mixed load: standard batch vs continuous)
+  bench   run the benchmark, writing bench/results.json
+          (options: --n N --seeds 42,43,44,45,46 --out PATH)
+  sim     run one scenario
+          (options: --mix uniform|mixed|wet|thick
+                    --strategy careful|standard|rush|continuous
+                    --n N --seed SEED --json)
+
+exit codes: 0 success, 2 usage/refusal, 1 error
+"""
+
+
+class CoreUnavailable(Exception):
+    """kiln.core could not be imported; the CLI must refuse."""
+
+
+def load_core():
+    try:
+        from kiln import core
+    except ImportError as exc:
+        raise CoreUnavailable(
+            f"kiln.core is unavailable ({exc}); refusing to run. "
+            "Build/merge slice A (core) first; numbers are never "
+            "fabricated."
+        ) from exc
+    return core
+
+
+def simulate(core, mix, strategy, n, seed):
+    pieces = core.generate_pieces(n, seed=seed, mix=mix)
+    if strategy == "continuous":
+        return core.simulate_continuous(pieces, seed=seed)
+    factory = {
+        "careful": core.curve_careful,
+        "standard": core.curve_standard,
+        "rush": core.curve_rush,
+    }[strategy]
+    return core.simulate_batch(pieces, factory(), seed=seed)
+
+
+def format_metrics(title, metrics):
+    lines = [title]
+    for key in METRIC_KEYS:
+        if key in metrics:
+            value = metrics[key]
+            if isinstance(value, float):
+                lines.append(f"  {key}: {value:.4f}")
+            else:
+                lines.append(f"  {key}: {value}")
+    return "\n".join(lines)
+
+
+def cmd_demo(core):
+    n, seed, mix = 24, 42, "mixed"
+    print("Kiln Protocol demo — " + LABEL)
+    print(f"small real run: {n} pieces, mix={mix}, seed={seed}")
+    batch = simulate(core, mix, "standard", n, seed)
+    print(format_metrics("batch (standard curve, shared by the load):", batch))
+    continuous = simulate(core, mix, "continuous", n, seed)
+    print(format_metrics("continuous (own ideal curve per piece):", continuous))
+    print(
+        "Read it honestly: continuous usually wins quality on a mixed "
+        "load and pays for it in cost_per_good. Full numbers: bin/kiln bench."
+    )
+    return 0
+
+
+def cmd_sim(core, args):
+    metrics = simulate(core, args.mix, args.strategy, args.n, args.seed)
+    if args.json:
+        print(json.dumps(
+            {
+                "simulation": True,
+                "label": LABEL,
+                "mix": args.mix,
+                "strategy": args.strategy,
+                "n": args.n,
+                "seed": args.seed,
+                "metrics": {k: metrics[k] for k in METRIC_KEYS if k in metrics},
+            },
+            indent=2,
+        ))
+    else:
+        print("Kiln Protocol sim — " + LABEL)
+        print(format_metrics(
+            f"mix={args.mix} strategy={args.strategy} "
+            f"n={args.n} seed={args.seed}:",
+            metrics,
+        ))
+    return 0
+
+
+def cmd_bench(rest):
+    # Refuse before delegating, so a missing core is exit 2 even if the
+    # bench script itself cannot be found.
+    load_core()
+    bench_script = ROOT / "bench" / "bench.py"
+    if not bench_script.is_file():
+        print(f"error: benchmark script not found: {bench_script}",
+              file=sys.stderr)
+        return 1
+    completed = subprocess.run(
+        [sys.executable, str(bench_script), *rest],
+    )
+    return completed.returncode
+
+
+def main(argv=None):
+    argv = list(sys.argv[1:] if argv is None else argv)
+    if not argv:
+        print(USAGE, file=sys.stderr)
+        return 2
+    command, rest = argv[0], argv[1:]
+    if command in ("-h", "--help", "help"):
+        print(USAGE)
+        return 0
+    if command not in ("demo", "bench", "sim"):
+        print(f"error: unknown command: {command}\n", file=sys.stderr)
+        print(USAGE, file=sys.stderr)
+        return 2
+
+    try:
+        if command == "bench":
+            if rest and rest[0] in ("-h", "--help"):
+                print(USAGE)
+                return 0
+            return cmd_bench(rest)
+        if command == "demo":
+            if rest:
+                print("error: demo takes no arguments\n", file=sys.stderr)
+                print(USAGE, file=sys.stderr)
+                return 2
+            return cmd_demo(load_core())
+        # sim: parse usage first (argparse exits 2 on usage errors,
+        # 0 on --help), then refuse if the core is unavailable.
+        parser = argparse.ArgumentParser(
+            prog="kiln sim",
+            description="Run one Kiln Protocol scenario (simulation).",
+        )
+        parser.add_argument("--mix", choices=MIXES, default="mixed")
+        parser.add_argument(
+            "--strategy", choices=STRATEGIES, default="standard"
+        )
+        parser.add_argument("--n", type=int, default=48)
+        parser.add_argument("--seed", type=int, default=42)
+        parser.add_argument("--json", action="store_true")
+        args = parser.parse_args(rest)
+        if args.n <= 0:
+            parser.error("--n must be positive")  # exits 2 (usage)
+        return cmd_sim(load_core(), args)
+    except CoreUnavailable as exc:
+        print(f"refusal: {exc}", file=sys.stderr)
+        return 2
+    except SystemExit:
+        raise
+    except Exception as exc:
+        print(f"error: {exc}", file=sys.stderr)
+        return 1
+
+
+if __name__ == "__main__":
+    sys.exit(main())
