@@ -1,0 +1,1735 @@
+{
+  "simulation": true,
+  "label": "Simulation with invented constants; not measured kiln data. See SPEC.md section 11 (honest limits).",
+  "n_per_seed": 120,
+  "seeds": [
+    42,
+    43,
+    44,
+    45,
+    46
+  ],
+  "mixes": [
+    "uniform",
+    "mixed",
+    "wet",
+    "thick"
+  ],
+  "strategies": [
+    "careful",
+    "standard",
+    "rush",
+    "continuous"
+  ],
+  "metrics": [
+    "pieces",
+    "loads",
+    "good",
+    "cracked",
+    "mean_quality",
+    "crack_rate",
+    "good_rate",
+    "duration_hours_per_load",
+    "throughput_good_per_day",
+    "energy_proxy",
+    "cost_per_good"
+  ],
+  "scenarios": [
+    {
+      "mix": "uniform",
+      "strategy": "careful",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 0.984,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 41.142857142857146,
+            "energy_proxy": 103.33575,
+            "cost_per_good": 0.86113125
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 0.984,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 41.142857142857146,
+            "energy_proxy": 103.33575,
+            "cost_per_good": 0.86113125
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 0.984,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 27.42857142857143,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.291696875
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 0.984,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 27.42857142857143,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.291696875
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 0.984,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 41.142857142857146,
+            "energy_proxy": 103.33575,
+            "cost_per_good": 0.86113125
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 2.4,
+        "good": 120.0,
+        "cracked": 0.0,
+        "mean_quality": 0.984,
+        "crack_rate": 0.0,
+        "good_rate": 1.0,
+        "duration_hours_per_load": 35.0,
+        "throughput_good_per_day": 35.65714285714286,
+        "energy_proxy": 124.0029,
+        "cost_per_good": 1.0333575
+      }
+    },
+    {
+      "mix": "uniform",
+      "strategy": "standard",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 112,
+            "cracked": 8,
+            "mean_quality": 0.9014396666831727,
+            "crack_rate": 0.06666666666666667,
+            "good_rate": 0.9333333333333333,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 73.19596986475446,
+            "energy_proxy": 54.838366093333335,
+            "cost_per_good": 0.4896282686904762
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 111,
+            "cracked": 9,
+            "mean_quality": 0.8943960015733851,
+            "crack_rate": 0.075,
+            "good_rate": 0.925,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 72.54243441953345,
+            "energy_proxy": 54.838366093333335,
+            "cost_per_good": 0.49403933417417417
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 110,
+            "cracked": 10,
+            "mean_quality": 0.8873409091892007,
+            "crack_rate": 0.08333333333333333,
+            "good_rate": 0.9166666666666666,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 47.925932649541615,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 0.7477959012727273
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 113,
+            "cracked": 7,
+            "mean_quality": 0.9085868784801983,
+            "crack_rate": 0.058333333333333334,
+            "good_rate": 0.9416666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 49.233003539983656,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 0.7279429127433629
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 112,
+            "cracked": 8,
+            "mean_quality": 0.9015828158538494,
+            "crack_rate": 0.06666666666666667,
+            "good_rate": 0.9333333333333333,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 73.19596986475446,
+            "energy_proxy": 54.838366093333335,
+            "cost_per_good": 0.4896282686904762
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 2.4,
+        "good": 111.6,
+        "cracked": 8.4,
+        "mean_quality": 0.8986692543559613,
+        "crack_rate": 0.06999999999999999,
+        "good_rate": 0.93,
+        "duration_hours_per_load": 18.361666666666668,
+        "throughput_good_per_day": 63.218662067713524,
+        "energy_proxy": 65.80603931200001,
+        "cost_per_good": 0.5898069371142434
+      }
+    },
+    {
+      "mix": "uniform",
+      "strategy": "rush",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 74,
+            "cracked": 46,
+            "mean_quality": 0.5467377899438527,
+            "crack_rate": 0.38333333333333336,
+            "good_rate": 0.6166666666666667,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 102.46153846153848,
+            "energy_proxy": 26.223599999999998,
+            "cost_per_good": 0.35437297297297293
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 83,
+            "cracked": 37,
+            "mean_quality": 0.601256592319323,
+            "crack_rate": 0.30833333333333335,
+            "good_rate": 0.6916666666666667,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 114.92307692307693,
+            "energy_proxy": 26.223599999999998,
+            "cost_per_good": 0.3159469879518072
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 70,
+            "cracked": 50,
+            "mean_quality": 0.5228551360233241,
+            "crack_rate": 0.4166666666666667,
+            "good_rate": 0.5833333333333334,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 64.61538461538463,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 0.5619342857142857
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 83,
+            "cracked": 37,
+            "mean_quality": 0.600771437060182,
+            "crack_rate": 0.30833333333333335,
+            "good_rate": 0.6916666666666667,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 76.61538461538463,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 0.47392048192771086
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 2,
+            "good": 71,
+            "cracked": 49,
+            "mean_quality": 0.5288859256086645,
+            "crack_rate": 0.4083333333333333,
+            "good_rate": 0.5916666666666667,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 98.30769230769232,
+            "energy_proxy": 26.223599999999998,
+            "cost_per_good": 0.3693464788732394
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 2.4,
+        "good": 76.2,
+        "cracked": 43.8,
+        "mean_quality": 0.5601013761910693,
+        "crack_rate": 0.36500000000000005,
+        "good_rate": 0.635,
+        "duration_hours_per_load": 8.666666666666666,
+        "throughput_good_per_day": 91.3846153846154,
+        "energy_proxy": 31.46832,
+        "cost_per_good": 0.4151042414880032
+      }
+    },
+    {
+      "mix": "uniform",
+      "strategy": "continuous",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 1.0,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 96.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.8139251440125004
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 1.0,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 96.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.8139251440125004
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 1.0,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 96.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.8139251440125004
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 1.0,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 96.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.8139251440125004
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 120,
+            "cracked": 0,
+            "mean_quality": 1.0,
+            "crack_rate": 0.0,
+            "good_rate": 1.0,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 96.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.8139251440125004
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 120.0,
+        "good": 120.0,
+        "cracked": 0.0,
+        "mean_quality": 1.0,
+        "crack_rate": 0.0,
+        "good_rate": 1.0,
+        "duration_hours_per_load": 35.69166666666667,
+        "throughput_good_per_day": 96.0,
+        "energy_proxy": 457.6710172815,
+        "cost_per_good": 3.8139251440125
+      }
+    },
+    {
+      "mix": "mixed",
+      "strategy": "careful",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 76,
+            "cracked": 9,
+            "mean_quality": 0.7696889839450792,
+            "crack_rate": 0.075,
+            "good_rate": 0.6333333333333333,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 17.37142857142857,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 2.0395213815789472
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 71,
+            "cracked": 6,
+            "mean_quality": 0.7658523583268193,
+            "crack_rate": 0.05,
+            "good_rate": 0.5916666666666667,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 16.228571428571428,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 2.183149647887324
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 59,
+            "cracked": 10,
+            "mean_quality": 0.73005936369135,
+            "crack_rate": 0.08333333333333333,
+            "good_rate": 0.49166666666666664,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 13.485714285714286,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 2.627180084745763
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 65,
+            "cracked": 10,
+            "mean_quality": 0.7322000441539068,
+            "crack_rate": 0.08333333333333333,
+            "good_rate": 0.5416666666666666,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 14.857142857142858,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 2.384671153846154
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 68,
+            "cracked": 6,
+            "mean_quality": 0.7648003953840461,
+            "crack_rate": 0.05,
+            "good_rate": 0.5666666666666667,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 15.542857142857144,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 2.279465073529412
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 67.8,
+        "cracked": 8.2,
+        "mean_quality": 0.7525202291002403,
+        "crack_rate": 0.06833333333333333,
+        "good_rate": 0.565,
+        "duration_hours_per_load": 35.0,
+        "throughput_good_per_day": 15.497142857142856,
+        "energy_proxy": 155.003625,
+        "cost_per_good": 2.3027974683175203
+      }
+    },
+    {
+      "mix": "mixed",
+      "strategy": "standard",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 63,
+            "cracked": 28,
+            "mean_quality": 0.6272546066664009,
+            "crack_rate": 0.23333333333333334,
+            "good_rate": 0.525,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 27.448488699282926,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.3056753831746033
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 56,
+            "cracked": 22,
+            "mean_quality": 0.6377522973969991,
+            "crack_rate": 0.18333333333333332,
+            "good_rate": 0.4666666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 24.398656621584824,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.4688848060714288
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 54,
+            "cracked": 21,
+            "mean_quality": 0.6468013918911986,
+            "crack_rate": 0.175,
+            "good_rate": 0.45,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 23.527276027956795,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.5232879470370373
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 59,
+            "cracked": 19,
+            "mean_quality": 0.6509388953869288,
+            "crack_rate": 0.15833333333333333,
+            "good_rate": 0.49166666666666664,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 25.70572751202687,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.3941957481355933
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 60,
+            "cracked": 21,
+            "mean_quality": 0.6451337787163235,
+            "crack_rate": 0.175,
+            "good_rate": 0.5,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 26.14141780884088,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.3709591523333335
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 58.4,
+        "cracked": 22.2,
+        "mean_quality": 0.6415761940115702,
+        "crack_rate": 0.185,
+        "good_rate": 0.4866666666666667,
+        "duration_hours_per_load": 18.361666666666668,
+        "throughput_good_per_day": 25.44431333393846,
+        "energy_proxy": 82.25754914000001,
+        "cost_per_good": 1.4126006073503992
+      }
+    },
+    {
+      "mix": "mixed",
+      "strategy": "rush",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 20,
+            "cracked": 69,
+            "mean_quality": 0.33164948601355604,
+            "crack_rate": 0.575,
+            "good_rate": 0.16666666666666666,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 18.461538461538463,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 1.96677
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 23,
+            "cracked": 61,
+            "mean_quality": 0.36453122056717235,
+            "crack_rate": 0.5083333333333333,
+            "good_rate": 0.19166666666666668,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 21.230769230769234,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 1.7102347826086957
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 22,
+            "cracked": 68,
+            "mean_quality": 0.3447004664501396,
+            "crack_rate": 0.5666666666666667,
+            "good_rate": 0.18333333333333332,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 20.30769230769231,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 1.7879727272727273
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 17,
+            "cracked": 66,
+            "mean_quality": 0.3367221627378566,
+            "crack_rate": 0.55,
+            "good_rate": 0.14166666666666666,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 15.692307692307695,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 2.3138470588235296
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 16,
+            "cracked": 73,
+            "mean_quality": 0.3095472389874191,
+            "crack_rate": 0.6083333333333333,
+            "good_rate": 0.13333333333333333,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 14.76923076923077,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 2.4584625
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 19.6,
+        "cracked": 67.4,
+        "mean_quality": 0.33743011495122877,
+        "crack_rate": 0.5616666666666666,
+        "good_rate": 0.16333333333333333,
+        "duration_hours_per_load": 8.666666666666666,
+        "throughput_good_per_day": 18.092307692307692,
+        "energy_proxy": 39.3354,
+        "cost_per_good": 2.0474574137409904
+      }
+    },
+    {
+      "mix": "mixed",
+      "strategy": "continuous",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 114,
+            "cracked": 6,
+            "mean_quality": 0.93846135909363,
+            "crack_rate": 0.05,
+            "good_rate": 0.95,
+            "duration_hours_per_load": 36.60138888888889,
+            "throughput_good_per_day": 91.19999999999999,
+            "energy_proxy": 469.6410754027499,
+            "cost_per_good": 4.119658556164473
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 112,
+            "cracked": 8,
+            "mean_quality": 0.9256038968441622,
+            "crack_rate": 0.06666666666666667,
+            "good_rate": 0.9333333333333333,
+            "duration_hours_per_load": 36.3375,
+            "throughput_good_per_day": 89.6,
+            "energy_proxy": 466.38243671024986,
+            "cost_per_good": 4.164128899198659
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 108,
+            "cracked": 12,
+            "mean_quality": 0.8977501707820161,
+            "crack_rate": 0.1,
+            "good_rate": 0.9,
+            "duration_hours_per_load": 36.24027777777778,
+            "throughput_good_per_day": 86.4,
+            "energy_proxy": 465.0683786227499,
+            "cost_per_good": 4.306188690951388
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 112,
+            "cracked": 8,
+            "mean_quality": 0.924059050266611,
+            "crack_rate": 0.06666666666666667,
+            "good_rate": 0.9333333333333333,
+            "duration_hours_per_load": 36.81666666666667,
+            "throughput_good_per_day": 89.6,
+            "energy_proxy": 473.6194140615,
+            "cost_per_good": 4.22874476840625
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.947942922750292,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 36.50069444444444,
+            "throughput_good_per_day": 92.0,
+            "energy_proxy": 466.80271633837486,
+            "cost_per_good": 4.059154055116303
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 120.0,
+        "good": 112.2,
+        "cracked": 7.8,
+        "mean_quality": 0.9267634799473423,
+        "crack_rate": 0.065,
+        "good_rate": 0.9349999999999999,
+        "duration_hours_per_load": 36.49930555555555,
+        "throughput_good_per_day": 89.75999999999999,
+        "energy_proxy": 468.30280422712497,
+        "cost_per_good": 4.175574993967414
+      }
+    },
+    {
+      "mix": "wet",
+      "strategy": "careful",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 86,
+            "cracked": 34,
+            "mean_quality": 0.6775170325640552,
+            "crack_rate": 0.2833333333333333,
+            "good_rate": 0.7166666666666667,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 19.65714285714286,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.8023677325581395
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 91,
+            "cracked": 29,
+            "mean_quality": 0.7084859141837541,
+            "crack_rate": 0.24166666666666667,
+            "good_rate": 0.7583333333333333,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 20.8,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.7033365384615384
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 87,
+            "cracked": 33,
+            "mean_quality": 0.6860872498988012,
+            "crack_rate": 0.275,
+            "good_rate": 0.725,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 19.885714285714286,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.7816508620689655
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 93,
+            "cracked": 27,
+            "mean_quality": 0.7225756171442812,
+            "crack_rate": 0.225,
+            "good_rate": 0.775,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 21.257142857142856,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.6667056451612903
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 88,
+            "cracked": 32,
+            "mean_quality": 0.6894984422029455,
+            "crack_rate": 0.26666666666666666,
+            "good_rate": 0.7333333333333333,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 20.114285714285714,
+            "energy_proxy": 155.003625,
+            "cost_per_good": 1.7614048295454545
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 89.0,
+        "cracked": 31.0,
+        "mean_quality": 0.6968328511987674,
+        "crack_rate": 0.25833333333333336,
+        "good_rate": 0.7416666666666666,
+        "duration_hours_per_load": 35.0,
+        "throughput_good_per_day": 20.342857142857145,
+        "energy_proxy": 155.003625,
+        "cost_per_good": 1.7430931215590775
+      }
+    },
+    {
+      "mix": "wet",
+      "strategy": "standard",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 56,
+            "cracked": 64,
+            "mean_quality": 0.43485584474739997,
+            "crack_rate": 0.5333333333333333,
+            "good_rate": 0.4666666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 24.398656621584824,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.4688848060714288
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 60,
+            "cracked": 60,
+            "mean_quality": 0.4560471968713436,
+            "crack_rate": 0.5,
+            "good_rate": 0.5,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 26.14141780884088,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.3709591523333335
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 56,
+            "cracked": 64,
+            "mean_quality": 0.43813762799456446,
+            "crack_rate": 0.5333333333333333,
+            "good_rate": 0.4666666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 24.398656621584824,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.4688848060714288
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 62,
+            "cracked": 58,
+            "mean_quality": 0.4709696566175598,
+            "crack_rate": 0.48333333333333334,
+            "good_rate": 0.5166666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 27.012798402468913,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.3267346635483872
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 55,
+            "cracked": 65,
+            "mean_quality": 0.4237790011381644,
+            "crack_rate": 0.5416666666666666,
+            "good_rate": 0.4583333333333333,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 23.962966324770807,
+            "energy_proxy": 82.25754914000001,
+            "cost_per_good": 1.4955918025454547
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 57.8,
+        "cracked": 62.2,
+        "mean_quality": 0.44475786547380647,
+        "crack_rate": 0.5183333333333333,
+        "good_rate": 0.48166666666666663,
+        "duration_hours_per_load": 18.361666666666668,
+        "throughput_good_per_day": 25.18289915585005,
+        "energy_proxy": 82.25754914000001,
+        "cost_per_good": 1.4262110461140067
+      }
+    },
+    {
+      "mix": "wet",
+      "strategy": "rush",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 0,
+            "cracked": 116,
+            "mean_quality": 0.11903250728258476,
+            "crack_rate": 0.9666666666666667,
+            "good_rate": 0.0,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 0.0,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 39.3354
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 0,
+            "cracked": 114,
+            "mean_quality": 0.12772816619057512,
+            "crack_rate": 0.95,
+            "good_rate": 0.0,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 0.0,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 39.3354
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 0,
+            "cracked": 116,
+            "mean_quality": 0.11874396846302736,
+            "crack_rate": 0.9666666666666667,
+            "good_rate": 0.0,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 0.0,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 39.3354
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 0,
+            "cracked": 116,
+            "mean_quality": 0.11810217663402317,
+            "crack_rate": 0.9666666666666667,
+            "good_rate": 0.0,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 0.0,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 39.3354
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 3,
+            "good": 0,
+            "cracked": 115,
+            "mean_quality": 0.12261834228251849,
+            "crack_rate": 0.9583333333333334,
+            "good_rate": 0.0,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 0.0,
+            "energy_proxy": 39.3354,
+            "cost_per_good": 39.3354
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 3.0,
+        "good": 0.0,
+        "cracked": 115.4,
+        "mean_quality": 0.12124503217054579,
+        "crack_rate": 0.9616666666666667,
+        "good_rate": 0.0,
+        "duration_hours_per_load": 8.666666666666666,
+        "throughput_good_per_day": 0.0,
+        "energy_proxy": 39.3354,
+        "cost_per_good": 39.3354
+      }
+    },
+    {
+      "mix": "wet",
+      "strategy": "continuous",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 110,
+            "cracked": 10,
+            "mean_quality": 0.8960660203506393,
+            "crack_rate": 0.08333333333333333,
+            "good_rate": 0.9166666666666666,
+            "duration_hours_per_load": 41.143055555555556,
+            "throughput_good_per_day": 88.0,
+            "energy_proxy": 527.5736845252505,
+            "cost_per_good": 4.796124404775005
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 107,
+            "cracked": 13,
+            "mean_quality": 0.8736579475901337,
+            "crack_rate": 0.10833333333333334,
+            "good_rate": 0.8916666666666667,
+            "duration_hours_per_load": 41.167361111111106,
+            "throughput_good_per_day": 85.60000000000001,
+            "energy_proxy": 527.8853524683756,
+            "cost_per_good": 4.933507966994164
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 102,
+            "cracked": 18,
+            "mean_quality": 0.8383033994407856,
+            "crack_rate": 0.15,
+            "good_rate": 0.85,
+            "duration_hours_per_load": 40.948611111111106,
+            "throughput_good_per_day": 81.6,
+            "energy_proxy": 525.0803409802504,
+            "cost_per_good": 5.147846480198534
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 105,
+            "cracked": 15,
+            "mean_quality": 0.8596089897589495,
+            "crack_rate": 0.125,
+            "good_rate": 0.875,
+            "duration_hours_per_load": 41.19166666666667,
+            "throughput_good_per_day": 84.0,
+            "energy_proxy": 528.1970204115003,
+            "cost_per_good": 5.030447813442859
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 104,
+            "cracked": 16,
+            "mean_quality": 0.8524852557731347,
+            "crack_rate": 0.13333333333333333,
+            "good_rate": 0.8666666666666667,
+            "duration_hours_per_load": 41.045833333333334,
+            "throughput_good_per_day": 83.2,
+            "energy_proxy": 526.3270127527504,
+            "cost_per_good": 5.060836661084139
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 120.0,
+        "good": 105.6,
+        "cracked": 14.4,
+        "mean_quality": 0.8640243225827285,
+        "crack_rate": 0.12,
+        "good_rate": 0.8800000000000001,
+        "duration_hours_per_load": 41.09930555555555,
+        "throughput_good_per_day": 84.47999999999999,
+        "energy_proxy": 527.0126822276254,
+        "cost_per_good": 4.99375266529894
+      }
+    },
+    {
+      "mix": "thick",
+      "strategy": "careful",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 117,
+            "cracked": 3,
+            "mean_quality": 0.9521245617609974,
+            "crack_rate": 0.025,
+            "good_rate": 0.975,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 20.057142857142857,
+            "energy_proxy": 206.6715,
+            "cost_per_good": 1.766423076923077
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.9373867498294507,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 19.714285714285715,
+            "energy_proxy": 206.6715,
+            "cost_per_good": 1.7971434782608697
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 116,
+            "cracked": 4,
+            "mean_quality": 0.9459486725123919,
+            "crack_rate": 0.03333333333333333,
+            "good_rate": 0.9666666666666667,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 19.885714285714286,
+            "energy_proxy": 206.6715,
+            "cost_per_good": 1.7816508620689655
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 117,
+            "cracked": 3,
+            "mean_quality": 0.9514364043961733,
+            "crack_rate": 0.025,
+            "good_rate": 0.975,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 20.057142857142857,
+            "energy_proxy": 206.6715,
+            "cost_per_good": 1.766423076923077
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 5,
+            "good": 116,
+            "cracked": 4,
+            "mean_quality": 0.9456943702844782,
+            "crack_rate": 0.03333333333333333,
+            "good_rate": 0.9666666666666667,
+            "duration_hours_per_load": 35.0,
+            "throughput_good_per_day": 15.908571428571427,
+            "energy_proxy": 258.339375,
+            "cost_per_good": 2.227063577586207
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 4.2,
+        "good": 116.2,
+        "cracked": 3.8,
+        "mean_quality": 0.9465181517566983,
+        "crack_rate": 0.03166666666666666,
+        "good_rate": 0.9683333333333334,
+        "duration_hours_per_load": 35.0,
+        "throughput_good_per_day": 19.12457142857143,
+        "energy_proxy": 217.00507500000003,
+        "cost_per_good": 1.8677408143524392
+      }
+    },
+    {
+      "mix": "thick",
+      "strategy": "standard",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 99,
+            "cracked": 21,
+            "mean_quality": 0.7818781833432783,
+            "crack_rate": 0.175,
+            "good_rate": 0.825,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 32.350004538440594,
+            "energy_proxy": 109.67673218666667,
+            "cost_per_good": 1.1078457796632997
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 99,
+            "cracked": 21,
+            "mean_quality": 0.7806888351382691,
+            "crack_rate": 0.175,
+            "good_rate": 0.825,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 32.350004538440594,
+            "energy_proxy": 109.67673218666667,
+            "cost_per_good": 1.1078457796632997
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 95,
+            "cracked": 25,
+            "mean_quality": 0.7555524824391046,
+            "crack_rate": 0.20833333333333334,
+            "good_rate": 0.7916666666666666,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 31.042933647998545,
+            "energy_proxy": 109.67673218666667,
+            "cost_per_good": 1.154491917754386
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 98,
+            "cracked": 22,
+            "mean_quality": 0.7739243852849582,
+            "crack_rate": 0.18333333333333332,
+            "good_rate": 0.8166666666666667,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 32.02323681583008,
+            "energy_proxy": 109.67673218666667,
+            "cost_per_good": 1.119150328435374
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 5,
+            "good": 96,
+            "cracked": 24,
+            "mean_quality": 0.7614141206895302,
+            "crack_rate": 0.2,
+            "good_rate": 0.8,
+            "duration_hours_per_load": 18.361666666666668,
+            "throughput_good_per_day": 25.095761096487244,
+            "energy_proxy": 137.09591523333333,
+            "cost_per_good": 1.4280824503472223
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 4.2,
+        "good": 97.4,
+        "cracked": 22.6,
+        "mean_quality": 0.770691601379028,
+        "crack_rate": 0.18833333333333332,
+        "good_rate": 0.8116666666666668,
+        "duration_hours_per_load": 18.361666666666668,
+        "throughput_good_per_day": 30.57238812743941,
+        "energy_proxy": 115.160568796,
+        "cost_per_good": 1.1834832511727165
+      }
+    },
+    {
+      "mix": "thick",
+      "strategy": "rush",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 36,
+            "cracked": 79,
+            "mean_quality": 0.3172001117968531,
+            "crack_rate": 0.6583333333333333,
+            "good_rate": 0.3,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 24.923076923076927,
+            "energy_proxy": 52.447199999999995,
+            "cost_per_good": 1.4568666666666665
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 34,
+            "cracked": 74,
+            "mean_quality": 0.3393799527081471,
+            "crack_rate": 0.6166666666666667,
+            "good_rate": 0.2833333333333333,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 23.53846153846154,
+            "energy_proxy": 52.447199999999995,
+            "cost_per_good": 1.5425647058823528
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 35,
+            "cracked": 80,
+            "mean_quality": 0.3125553471329562,
+            "crack_rate": 0.6666666666666666,
+            "good_rate": 0.2916666666666667,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 24.230769230769234,
+            "energy_proxy": 52.447199999999995,
+            "cost_per_good": 1.4984914285714284
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 4,
+            "good": 37,
+            "cracked": 75,
+            "mean_quality": 0.336456178143076,
+            "crack_rate": 0.625,
+            "good_rate": 0.30833333333333335,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 25.61538461538462,
+            "energy_proxy": 52.447199999999995,
+            "cost_per_good": 1.4174918918918917
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 5,
+            "good": 34,
+            "cracked": 79,
+            "mean_quality": 0.3146241751064409,
+            "crack_rate": 0.6583333333333333,
+            "good_rate": 0.2833333333333333,
+            "duration_hours_per_load": 8.666666666666666,
+            "throughput_good_per_day": 18.83076923076923,
+            "energy_proxy": 65.55899999999998,
+            "cost_per_good": 1.9282058823529407
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 4.2,
+        "good": 35.2,
+        "cracked": 77.4,
+        "mean_quality": 0.32404315297749464,
+        "crack_rate": 0.645,
+        "good_rate": 0.29333333333333333,
+        "duration_hours_per_load": 8.666666666666666,
+        "throughput_good_per_day": 23.42769230769231,
+        "energy_proxy": 55.06955999999999,
+        "cost_per_good": 1.568724115073056
+      }
+    },
+    {
+      "mix": "thick",
+      "strategy": "continuous",
+      "seeds": [
+        42,
+        43,
+        44,
+        45,
+        46
+      ],
+      "runs": [
+        {
+          "seed": 42,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.9497789948818122,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 92.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.97974797636087
+          }
+        },
+        {
+          "seed": 43,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 112,
+            "cracked": 8,
+            "mean_quality": 0.927192750441484,
+            "crack_rate": 0.06666666666666667,
+            "good_rate": 0.9333333333333333,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 89.6,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 4.086348368584821
+          }
+        },
+        {
+          "seed": 44,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.9510138385516987,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 92.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.97974797636087
+          }
+        },
+        {
+          "seed": 45,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.9487876334163943,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 92.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.97974797636087
+          }
+        },
+        {
+          "seed": 46,
+          "metrics": {
+            "pieces": 120,
+            "loads": 120,
+            "good": 115,
+            "cracked": 5,
+            "mean_quality": 0.9507650293571948,
+            "crack_rate": 0.041666666666666664,
+            "good_rate": 0.9583333333333334,
+            "duration_hours_per_load": 35.69166666666667,
+            "throughput_good_per_day": 92.0,
+            "energy_proxy": 457.67101728150004,
+            "cost_per_good": 3.97974797636087
+          }
+        }
+      ],
+      "average": {
+        "pieces": 120.0,
+        "loads": 120.0,
+        "good": 114.4,
+        "cracked": 5.6,
+        "mean_quality": 0.9455076493297169,
+        "crack_rate": 0.04666666666666667,
+        "good_rate": 0.9533333333333334,
+        "duration_hours_per_load": 35.69166666666667,
+        "throughput_good_per_day": 91.52000000000001,
+        "energy_proxy": 457.6710172815,
+        "cost_per_good": 4.0010680548056605
+      }
+    }
+  ]
+}
